@@ -1,0 +1,61 @@
+{
+ "duration_s": 63.187,
+ "flash": [
+  159,
+  163
+ ],
+ "fps": 30,
+ "note": "Boundaries timed 2026-12-06 to voice/words.json sentence starts. Shot 1 hook plunge, 2 setting/age joke, 3 barrel+cat, 4 climb/lid/pump, 5 plunge, 6 deadpan bobbing, 7 roly-poly toy, 8 consequence/sign, 9 manager steals barrel, 10 callback.",
+ "shots": [
+  {
+   "id": 1,
+   "a": 0,
+   "b": 159
+  },
+  {
+   "id": 2,
+   "a": 159,
+   "b": 397
+  },
+  {
+   "id": 3,
+   "a": 397,
+   "b": 695
+  },
+  {
+   "id": 4,
+   "a": 695,
+   "b": 907
+  },
+  {
+   "id": 5,
+   "a": 907,
+   "b": 1014
+  },
+  {
+   "id": 6,
+   "a": 1014,
+   "b": 1164
+  },
+  {
+   "id": 7,
+   "a": 1164,
+   "b": 1489
+  },
+  {
+   "id": 8,
+   "a": 1489,
+   "b": 1655
+  },
+  {
+   "id": 9,
+   "a": 1655,
+   "b": 1818
+  },
+  {
+   "id": 10,
+   "a": 1818,
+   "b": 1896
+  }
+ ]
+}

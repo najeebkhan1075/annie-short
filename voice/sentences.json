@@ -1,0 +1,175 @@
+{
+ "full_duration": 63.187167,
+ "sentence_sum_raw": 72.077,
+ "scale": 0.8766620003607254,
+ "sentences": [
+  {
+   "sentence": "A sixty-three-year-old schoolteacher climbed into a pickle barrel, rode over Niagara Falls, and lived, on her birthday.",
+   "start": 0.0,
+   "end": 5.314,
+   "duration": 5.314,
+   "words": 17
+  },
+  {
+   "sentence": "Niagara Falls, October 24, 1901.",
+   "start": 5.314,
+   "end": 7.9,
+   "duration": 2.586,
+   "words": 5
+  },
+  {
+   "sentence": "Annie Edson Taylor was widowed and broke.",
+   "start": 7.9,
+   "end": 9.993,
+   "duration": 2.093,
+   "words": 7
+  },
+  {
+   "sentence": "She told the newspapers she was forty-three.",
+   "start": 9.993,
+   "end": 12.137,
+   "duration": 2.145,
+   "words": 7
+  },
+  {
+   "sentence": "She was not.",
+   "start": 12.137,
+   "end": 13.217,
+   "duration": 1.08,
+   "words": 3
+  },
+  {
+   "sentence": "So she designed a barrel: oak, iron hoops, a mattress, straps, and a two-hundred-pound anvil in the bottom to keep it upright.",
+   "start": 13.217,
+   "end": 18.868,
+   "duration": 5.651,
+   "words": 22
+  },
+  {
+   "sentence": "Two days earlier, she tested it with her cat.",
+   "start": 18.868,
+   "end": 20.909,
+   "duration": 2.041,
+   "words": 9
+  },
+  {
+   "sentence": "The cat survived, with a cut on its head.",
+   "start": 20.909,
+   "end": 23.158,
+   "duration": 2.249,
+   "words": 9
+  },
+  {
+   "sentence": "Then Annie climbed in with her lucky heart-shaped pillow.",
+   "start": 23.158,
+   "end": 25.77,
+   "duration": 2.612,
+   "words": 9
+  },
+  {
+   "sentence": "Friends screwed down the lid, pumped in air with a bicycle pump, corked the hole, and let the river take her.",
+   "start": 25.77,
+   "end": 30.226,
+   "duration": 4.456,
+   "words": 21
+  },
+  {
+   "sentence": "The barrel tipped over the Horseshoe Falls and fell a hundred and sixty-seven feet.",
+   "start": 30.226,
+   "end": 33.8,
+   "duration": 3.573,
+   "words": 14
+  },
+  {
+   "sentence": "Luckily, the barrel held together.",
+   "start": 33.8,
+   "end": 35.659,
+   "duration": 1.859,
+   "words": 5
+  },
+  {
+   "sentence": "Unluckily, Annie was inside it, being knocked to pieces in the dark.",
+   "start": 35.659,
+   "end": 38.816,
+   "duration": 3.158,
+   "words": 12
+  },
+  {
+   "sentence": "Why did it work?",
+   "start": 38.816,
+   "end": 40.0,
+   "duration": 1.184,
+   "words": 4
+  },
+  {
+   "sentence": "The anvil kept it upright, like the heavy base of a toy that refuses to tip over.",
+   "start": 40.0,
+   "end": 43.651,
+   "duration": 3.651,
+   "words": 17
+  },
+  {
+   "sentence": "The mattress spread the landing out.",
+   "start": 43.651,
+   "end": 45.458,
+   "duration": 1.807,
+   "words": 6
+  },
+  {
+   "sentence": "The trapped air kept her breathing.",
+   "start": 45.458,
+   "end": 47.265,
+   "duration": 1.807,
+   "words": 6
+  },
+  {
+   "sentence": "She came out bruised, with one small gash.",
+   "start": 47.265,
+   "end": 49.618,
+   "duration": 2.352,
+   "words": 8
+  },
+  {
+   "sentence": "She was the first person ever to survive the falls in a barrel.",
+   "start": 49.618,
+   "end": 52.516,
+   "duration": 2.898,
+   "words": 13
+  },
+  {
+   "sentence": "Her first words were: no one ought ever do that again.",
+   "start": 52.516,
+   "end": 55.154,
+   "duration": 2.638,
+   "words": 11
+  },
+  {
+   "sentence": "But fame never paid.",
+   "start": 55.154,
+   "end": 56.753,
+   "duration": 1.599,
+   "words": 4
+  },
+  {
+   "sentence": "Her manager ran off with the barrel, she spent her money on detectives, and she died poor.",
+   "start": 56.753,
+   "end": 60.612,
+   "duration": 3.859,
+   "words": 17
+  },
+  {
+   "sentence": "The barrel got the career.",
+   "start": 60.612,
+   "end": 62.289,
+   "duration": 1.677,
+   "words": 5
+  },
+  {
+   "sentence": "Annie got the bill.",
+   "start": 62.289,
+   "end": 63.187,
+   "duration": 0.898,
+   "words": 4
+  }
+ ]
+}
